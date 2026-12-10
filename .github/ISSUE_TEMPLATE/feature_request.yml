@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something the plugin should import or do
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should the plugin do?
+      description: Which XD feature should be imported, or what should work differently?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter to you?
+      description: How often does this come up in your files, and what do you do today instead?
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots or examples (no confidential files, issues are public).
+    validations:
+      required: false

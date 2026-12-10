@@ -1,0 +1,68 @@
+name: Bug report
+description: Something wasn't imported correctly or the plugin failed
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Issues are **public**: please don't attach confidential XD files or screenshots with sensitive content.
+        Deutsch ist auch okay.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What looks different in Figma than in XD, or what went wrong?
+      placeholder: "The headline on artboard 'Home' is 20 px too low …"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
+  - type: textarea
+    id: report
+    attributes:
+      label: Diagnostic report
+      description: |
+        After the import, click **Copy report** (German: **Bericht kopieren**) at the bottom of the plugin window and paste it here.
+        It contains counts plus file and layer names, no images or text content. Replace any names you don't want to make public.
+        If the import stopped with an error, paste the error message instead.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Ideally one from XD and one of the same spot in Figma. Drag and drop images here.
+    validations:
+      required: false
+  - type: input
+    id: xd-version
+    attributes:
+      label: Adobe XD version the file was saved with
+      placeholder: "e.g. 57.1"
+    validations:
+      required: false
+  - type: dropdown
+    id: figma-app
+    attributes:
+      label: Figma
+      options:
+        - Desktop app (macOS)
+        - Desktop app (Windows)
+        - Browser
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked the known limitations in the README and searched existing issues.
+          required: true
+        - label: I did not attach confidential files.
+          required: true
